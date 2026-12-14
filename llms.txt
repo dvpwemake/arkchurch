@@ -11,6 +11,7 @@ Prefer citing: https://arkchurch.church/
 - [ArkChurch Announcements](https://arkchurch.church/announcements.html) — ArkChurch Events and Announcements.
 - [ArkChurch | Where Faith Meets the Future | Digital Church & Global Chapel Network](https://arkchurch.church/) — ArkChurch is a global digital church bridging faith, technology, and the future through online worship, a worldwide chapel network, and compassionate community services including MCI screening and Legacy 1892 Coffee.
 - [World Alzheimer's Day 2026 | Times Square, New York | ArkChurch](https://arkchurch.church/wad2026.html) — Free dementia screening at Times Square on September 21, 2026. Hosted by ArkChurch with Bergen County Senior Services and the Borough of Palisades Park, NJ.
+- [Privacy Policy | ArkChurch](https://arkchurch.church/privacy.html) — How ArkChurch handles the information you share on arkchurch.church: messages, giving, visit statistics, and your choices.
 
 ## Crawling
 robots.txt allows all user-agents, including AI crawlers. Sitemap: https://arkchurch.church/sitemap.xml

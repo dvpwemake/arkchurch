@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>Privacy Policy | ArkChurch</title>
+<meta name="description" content="How ArkChurch, an initiative of AppChurch Global Foundation, handles the information you share on arkchurch.church: messages, giving, visit statistics, and your choices.">
+<meta name="robots" content="index,follow">
+<meta name="author" content="ArkChurch">
+<meta name="theme-color" content="#1A2B5A">
+<link rel="canonical" href="https://arkchurch.church/privacy.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ArkChurch">
+<meta property="og:title" content="Privacy Policy | ArkChurch">
+<meta property="og:description" content="How ArkChurch handles the information you share on arkchurch.church, and the choices you have.">
+<meta property="og:url" content="https://arkchurch.church/privacy.html"><meta property="og:image" content="https://arkchurch.church/img/appchurchlogo.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Privacy Policy | ArkChurch">
+<meta name="twitter:description" content="How ArkChurch handles the information you share on arkchurch.church, and the choices you have.">
+<meta name="twitter:image" content="https://arkchurch.church/img/appchurchlogo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+/* === TOKENS (same as index.html) === */
+:root{
+  --navy:#1A2B5A;--navy-dk:#0F1C40;--navy-pale:#EEF1FA;
+  --crimson:#8B1A28;
+  --gold:#B8913A;--gold-lt:#D4AD62;--gold-pale:#FBF6EC;--gold-ink:#8A6A22;
+  --bg:#FFFDF7;--bg-w:#FFFFFF;--bg-warm:#FBF4E6;
+  --dark:#221A0A;
+  --text:#1A1E2E;--text-mid:#454D6A;--text-dim:#8892B0;
+  --border:#E8DFC8;--border-gold:rgba(184,145,58,.28);
+  --sh-md:0 4px 20px rgba(184,145,58,.14);
+  --r:12px;--r-lg:20px;
+  --fs:'Plus Jakarta Sans',system-ui,sans-serif;
+  --ff:'Fraunces',Georgia,serif;
+  --tr:.25s cubic-bezier(.4,0,.2,1);
+  --nav-h:63px;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--fs);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-top:var(--nav-h)}
+::selection{background:var(--gold);color:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+button{cursor:pointer;font-family:var(--fs);border:none;background:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.container{width:100%;max-width:1160px;margin:0 auto;padding:0 1.2rem}
+
+/* === TYPOGRAPHY (same as index.html) === */
+.eyebrow{display:inline-block;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.6rem}
+.sec-title{font-family:var(--ff);font-size:clamp(1.55rem,4.5vw,2.3rem);font-weight:600;line-height:1.2;color:var(--text);margin-bottom:.75rem}
+.sec-title span{color:var(--gold)}
+.divider{width:44px;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-lt));border-radius:3px;margin:.75rem auto 1.1rem}
+
+/* === BUTTONS === */
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.68rem 1.35rem;border-radius:100px;font-size:.88rem;font-weight:600;transition:all var(--tr);white-space:nowrap;border:2px solid transparent}
+.btn-g{background:var(--gold);color:#fff;border-color:var(--gold)}
+.btn-g:hover{background:#9A7A2E;transform:translateY(-1px);box-shadow:0 6px 18px rgba(184,145,58,.3)}
+.btn-full{width:100%;justify-content:center;padding:.82rem 1.35rem}
+
+/* === NAV (same as index.html) === */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,253,247,.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1.5px solid var(--border-gold);transition:all var(--tr)}
+#nav.scrolled{box-shadow:0 2px 20px rgba(184,145,58,.12);border-bottom-color:var(--gold)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 1.2rem;max-width:1160px;margin:0 auto}
+.nav-logo{display:flex;align-items:center;gap:.55rem;flex-shrink:0}
+.nav-logo img{height:34px;width:auto}
+.nav-logo span{font-family:var(--ff);font-size:1.1rem;font-weight:700;color:var(--text)}
+.nav-links{display:none;align-items:center;gap:.15rem;list-style:none}
+.nav-links a{padding:.42rem .72rem;border-radius:8px;font-size:.86rem;font-weight:500;color:var(--text-mid);transition:all var(--tr)}
+.nav-links a:hover{background:var(--gold-pale);color:var(--gold)}
+.nav-acts{display:flex;align-items:center;gap:.55rem}
+.hamburger{display:flex;flex-direction:column;gap:5px;padding:.4rem;border-radius:8px;transition:background var(--tr)}
+.hamburger:hover{background:var(--gold-pale)}
+.hamburger span{display:block;width:21px;height:2px;background:var(--text);border-radius:2px;transition:all var(--tr)}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.drawer{position:fixed;top:var(--nav-h);left:0;right:0;background:var(--bg-w);border-bottom:1px solid var(--border);box-shadow:var(--sh-md);z-index:998;transform:translateY(-110%);transition:transform var(--tr);padding:1rem 1.2rem 1.5rem}
+.drawer.open{transform:none}
+.drawer ul{list-style:none;display:flex;flex-direction:column;gap:.25rem;margin-bottom:.9rem}
+.drawer ul a{display:block;padding:.6rem .85rem;border-radius:8px;font-size:.93rem;font-weight:500;color:var(--text-mid);transition:all var(--tr)}
+.drawer ul a:hover{background:var(--gold-pale);color:var(--gold)}
+@media(min-width:768px){.nav-links{display:flex}.hamburger,.drawer{display:none}}
+
+/* === POLICY === */
+.pp-head{background:linear-gradient(180deg,var(--bg-warm),var(--bg));border-bottom:1px solid var(--border-gold);padding:3rem 0 2.2rem;text-align:center}
+.pp-date{font-size:.85rem;color:var(--text-mid)}
+.pp{max-width:760px;margin:0 auto;padding:2.5rem 1.2rem 4rem}
+.pp-intro{font-size:1.02rem;color:var(--text);line-height:1.75;margin-bottom:1.6rem}
+.pp section{padding:1.6rem 0 .4rem;border-top:1px solid var(--border)}
+.pp h2{font-family:var(--ff);font-size:1.3rem;font-weight:600;line-height:1.3;color:var(--navy);margin-bottom:.7rem}
+.pp h2 .n{color:var(--gold-ink);margin-right:.35rem}
+.pp h3{font-size:.95rem;font-weight:700;color:var(--text);margin:1rem 0 .35rem}
+.pp p{font-size:.95rem;color:var(--text-mid);line-height:1.75;margin-bottom:.85rem}
+.pp ul{margin:0 0 .95rem 1.2rem;color:var(--text-mid);font-size:.95rem;line-height:1.7}
+.pp li{margin-bottom:.35rem}
+.pp li::marker{color:var(--gold)}
+.pp strong{color:var(--text);font-weight:600}
+.pp a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px;overflow-wrap:anywhere}
+.pp a:hover{color:var(--gold-ink)}
+.pp code{font-size:.85em;background:var(--gold-pale);border:1px solid var(--border);border-radius:5px;padding:.05rem .35rem;color:var(--text);overflow-wrap:anywhere}
+.pp-blessing{font-family:var(--ff);font-style:italic;color:var(--text-mid);text-align:center;margin-top:2rem;font-size:1rem}
+
+/* === FOOTER (same as index.html) === */
+footer{background:var(--dark);color:rgba(255,248,230,.65);padding:3rem 0 2rem}
+.ft-grid{display:grid;gap:2rem;margin-bottom:2rem}
+.ft-brand .ft-logo{display:flex;align-items:center;gap:.55rem;margin-bottom:.75rem}
+.ft-brand .ft-logo img{height:30px;border-radius:50%}
+.ft-brand .ft-logo span{font-family:var(--ff);font-size:1.05rem;font-weight:700;color:#fff}
+.ft-brand p{font-size:.8rem;line-height:1.7;max-width:275px;color:rgba(255,248,230,.5)}
+.ft-sec h4{font-size:.72rem;font-weight:700;color:var(--gold-lt);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.85rem}
+.ft-links{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.ft-links a{font-size:.8rem;color:rgba(255,248,230,.45);transition:color var(--tr)}
+.ft-links a:hover{color:var(--gold-lt)}
+.ft-bot{border-top:1px solid rgba(184,145,58,.25);padding-top:1.4rem;display:flex;flex-direction:column;gap:.7rem;align-items:center;text-align:center}
+.ft-copy{font-size:.73rem;color:rgba(255,248,230,.3)}
+.ft-copy a{color:rgba(255,248,230,.6);text-decoration:underline;text-underline-offset:2px;transition:color var(--tr)}
+.ft-copy a:hover{color:var(--gold-lt)}
+@media(min-width:600px){.ft-grid{grid-template-columns:1.5fr 1fr 1fr 1fr}}
+@media(min-width:768px){.ft-bot{flex-direction:row;justify-content:space-between;text-align:left}}
+
+/* === MISC === */
+#btt{position:fixed;bottom:1.4rem;right:1.4rem;width:42px;height:42px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-md);opacity:0;pointer-events:none;transition:all var(--tr);z-index:500;font-size:1rem}
+#btt.on{opacity:1;pointer-events:all}
+#btt:hover{background:#9A7A2E;transform:translateY(-2px)}
+</style>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6fe624edbc114795b04c98dfe07aa8a9"}'></script><!-- End Cloudflare Web Analytics --><script defer src='https://seohub.meet50hub.workers.dev/t.js'></script>
+</head>
+<body>
+
+<!-- NAV (same links as index.html) -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-in">
+    <a href="/" class="nav-logo" aria-label="ArkChurch Home">
+      <img src="img/appchurch round logo.png" alt="ArkChurch Logo">
+      <span>ArkChurch</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#ministry">Ministry</a></li>
+      <li><a href="/#community">Community</a></li>
+      <li><a href="/#goodnews">Good News</a></li>
+      <li><a href="/#support">Support</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <div class="nav-acts">
+      <a href="https://www.zeffy.com/en-US/donation-form/donate-to-appchurch" target="_blank" rel="noopener" class="btn btn-g" style="display:none;font-size:.8rem;padding:.5rem 1.1rem" id="nav-give">Give</a>
+      <button class="hamburger" id="hbg" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="drawer" id="drw" aria-hidden="true">
+  <ul>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#ministry">Ministry</a></li>
+    <li><a href="/#community">Community</a></li>
+    <li><a href="/#goodnews">Good News</a></li>
+    <li><a href="/#support">Support Us</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <a href="https://www.zeffy.com/en-US/donation-form/donate-to-appchurch" target="_blank" rel="noopener" class="btn btn-g btn-full">Give / Support</a>
+</div>
+
+<main>
+  <header class="pp-head">
+    <div class="container">
+      <span class="eyebrow">Our Commitment to You</span>
+      <h1 class="sec-title">Privacy <span>Policy</span></h1>
+      <div class="divider"></div>
+      <p class="pp-date">Effective December 14, 2026</p>
+    </div>
+  </header>
+
+  <article class="pp">
+    <p class="pp-intro">ArkChurch is a community of faith, and we want you to feel at home here. This policy explains, in plain words, what information our website collects when you visit arkchurch.church, why we collect it, who else receives it, and the choices you have. We collect as little as we can, and we never sell it.</p>
+
+    <section aria-labelledby="s1">
+      <h2 id="s1"><span class="n">1.</span>Who we are</h2>
+      <p>This website is run by ArkChurch, an initiative of AppChurch Global Foundation (&ldquo;ArkChurch,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;). If you have any question about this policy or about your information, please write to us at <a href="mailto:contact@arkchurch.church">contact@arkchurch.church</a>.</p>
+    </section>
+
+    <section aria-labelledby="s2">
+      <h2 id="s2"><span class="n">2.</span>Information you choose to give us</h2>
+      <p>You can browse our website without telling us who you are. We receive personal information only when you choose to send it.</p>
+      <h3>Our contact form</h3>
+      <p>The &ldquo;Send Us a Message&rdquo; form on our home page is delivered by Formspree (formspree.io). It sends us, by email, your name, your email address, the topic you pick, your message, and whether you ticked the box to receive ArkChurch updates. Formspree handles this information under its own privacy policy.</p>
+      <p>We use what you send only to reply to you and to follow up on what you asked. If you tick the updates box, we may also use your email address to send you ArkChurch updates, and you can ask us to stop at any time.</p>
+      <h3>Email</h3>
+      <p>When you write to one of our addresses, such as contact@arkchurch.church or info@arkchurch.church, we receive your email address and whatever you include in your message, and we use it to answer you.</p>
+    </section>
+
+    <section aria-labelledby="s3">
+      <h2 id="s3"><span class="n">3.</span>Visit statistics</h2>
+      <p>To learn which pages help people and how to serve visitors better, our own visit script records:</p>
+      <ul>
+        <li>the pages you view, how long each page is visible, and how far down you scroll;</li>
+        <li>what you click: the words on links and buttons (email addresses and long numbers are masked);</li>
+        <li>where you came from, such as a search engine, a link on another site, or a campaign tag;</li>
+        <li>your type of device and browser;</li>
+        <li>your approximate city, region and country, as inferred by our network provider.</li>
+      </ul>
+      <p>The script sets no cookie. It uses only a temporary visit id kept in your browser tab (session storage). It does not record what you type into forms, and it keeps no IP address, except the address of a sender that floods or attacks the site, which we keep to protect the site. It does not run at all when your browser sends a Global Privacy Control signal.</p>
+      <p>Visit records are kept until we delete them. We do not sell or share this data, and we do not use it for advertising.</p>
+    </section>
+
+    <section aria-labelledby="s4">
+      <h2 id="s4"><span class="n">4.</span>Cloudflare Web Analytics</h2>
+      <p>We also use Cloudflare Web Analytics, which counts page views and measures how fast our pages load. It does not use cookies.</p>
+    </section>
+
+    <section aria-labelledby="s5">
+      <h2 id="s5"><span class="n">5.</span>Information kept in your browser</h2>
+      <p>Some of our pages use your browser&rsquo;s own storage. What is stored there stays on your device and is not sent to us.</p>
+      <ul>
+        <li>Our World Alzheimer&rsquo;s Day page looks in your browser&rsquo;s local storage for saved news and announcement items (under the names <code>appchurch_news</code> and <code>appchurch_announcements</code>) to show its news ticker and announcement banner. That page only reads these entries; it does not create them.</li>
+        <li>Our partnership slide deck may remember how you arranged its slide list (<code>deck-stage.railWidth</code> and <code>deck-stage.railVisible</code>).</li>
+        <li>The temporary visit id described in section 3 is kept in session storage and ends with your browsing session.</li>
+      </ul>
+      <p>You can clear this storage at any time in your browser&rsquo;s settings.</p>
+    </section>
+
+    <section aria-labelledby="s6">
+      <h2 id="s6"><span class="n">6.</span>Giving</h2>
+      <p>Our &ldquo;Give&rdquo; links take you to Zeffy (www.zeffy.com), which processes donations for us. Zeffy collects your payment and donor details under its own privacy policy. We never see or store your card number.</p>
+    </section>
+
+    <section aria-labelledby="s7">
+      <h2 id="s7"><span class="n">7.</span>Videos and other services</h2>
+      <p>Our pages rely on a few outside services. When your browser loads a file from one of them, that provider receives standard request information, such as your IP address and browser type, and handles it under its own privacy policy.</p>
+      <ul>
+        <li><strong>YouTube.</strong> Some pages show video thumbnails from YouTube (youtube.com, ytimg.com). The video player itself loads only when you press play, and YouTube may then collect data about your viewing.</li>
+        <li><strong>Google Fonts.</strong> Our typefaces load from Google Fonts.</li>
+        <li><strong>unpkg.com.</strong> Some page scripts load from unpkg.com.</li>
+        <li><strong>GitHub Pages.</strong> Our website is hosted on GitHub Pages.</li>
+        <li><strong>News publishers.</strong> The Good News section on our home page shows pictures that load from the websites of the publishers whose stories we share.</li>
+        <li><strong>Apple App Store.</strong> Our app links take you to the Apple App Store.</li>
+      </ul>
+      <p>Other links on our site, such as to Google Calendar, Legacy 1892 Coffee, or the news stories we share, take you to websites we do not control. Their own privacy policies apply there.</p>
+    </section>
+
+    <section aria-labelledby="s8">
+      <h2 id="s8"><span class="n">8.</span>How we use and share information</h2>
+      <p>We use information only to answer you, to care for what you asked of us, and to understand and improve our website. We do not sell or share your personal information, and we do not use it for advertising. Beyond the service providers named in this policy, who help us run the website, we do not pass it to anyone else.</p>
+    </section>
+
+    <section aria-labelledby="s9">
+      <h2 id="s9"><span class="n">9.</span>Your choices and California privacy rights</h2>
+      <p>We honor Global Privacy Control. When your browser sends this signal, our visit script does not run.</p>
+      <p>We do not sell or share personal information, as those terms are used in the California Consumer Privacy Act as amended by the California Privacy Rights Act. If you live in California, you may ask to know what personal information we have about you, to correct it, or to delete it. Write to us at <a href="mailto:contact@arkchurch.church">contact@arkchurch.church</a>. We will not treat you differently for making a request.</p>
+    </section>
+
+    <section aria-labelledby="s10">
+      <h2 id="s10"><span class="n">10.</span>Children</h2>
+      <p>Our website is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child has sent us information, please contact us and we will delete it.</p>
+    </section>
+
+    <section aria-labelledby="s11">
+      <h2 id="s11"><span class="n">11.</span>Changes to this policy</h2>
+      <p>If we update this policy, we will post the new version on this page with a new effective date.</p>
+    </section>
+
+    <section aria-labelledby="s12">
+      <h2 id="s12"><span class="n">12.</span>Contact us</h2>
+      <p>For any privacy question or request, please email <a href="mailto:contact@arkchurch.church">contact@arkchurch.church</a>. We are glad to help.</p>
+      <p class="pp-blessing">Grace and peace to you.</p>
+    </section>
+  </article>
+</main>
+
+<!-- FOOTER (matches index.html footer) -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="ft-logo"><img src="img/appchurch round logo.png" alt="ArkChurch"><span>ArkChurch</span></div>
+        <p>Where faith meets the future. A global digital church and chapel network proclaiming Jesus Christ in the age of technology and digital life.</p>
+      </div>
+      <div class="ft-sec"><h4>Ministry</h4><ul class="ft-links"><li><a href="/#about">About Us</a></li><li><a href="/#ministry">What We Do</a></li><li><a href="/#support">Give / Support</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+      <div class="ft-sec"><h4>Community</h4><ul class="ft-links"><li><a href="/#community">Community Services</a></li><li><a href="/#goodnews">Good News</a></li><li><a href="/#ann">Events</a></li><li><a href="https://legacy1892.coffee" target="_blank" rel="noopener">Legacy 1892 Coffee</a></li></ul></div>
+      <div class="ft-sec"><h4>Connect</h4><ul class="ft-links"><li><a href="mailto:contact@arkchurch.church">Email Us</a></li><li><a href="https://apps.apple.com/us/app/appchurch-pro/id1556255525" target="_blank" rel="noopener">Download App</a></li><li><a href="MCIpartner.html">MCI Partner Info</a></li><li><a href="wad2026.html">World Alzheimer&rsquo;s Day</a></li></ul></div>
+    </div>
+    <div class="ft-bot">
+      <p class="ft-copy">&copy; 2020&ndash;<span id="yr"></span> ArkChurch, an initiative of AppChurch Global Foundation. All rights reserved. &middot; <a href="privacy.html" aria-current="page">Privacy</a></p>
+    </div>
+  </div>
+</footer>
+
+<button id="btt" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">&uarr;</button>
+
+<script>
+(function () {
+  'use strict';
+  var nav = document.getElementById('nav'), drw = document.getElementById('drw'), hbg = document.getElementById('hbg'), give = document.getElementById('nav-give'), btt = document.getElementById('btt');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  window.addEventListener('scroll', function () {
+    var s = window.scrollY > 60;
+    nav.classList.toggle('scrolled', s);
+    give.style.display = s ? 'inline-flex' : 'none';
+    btt.classList.toggle('on', window.scrollY > 400);
+  }, { passive: true });
+  function closeDrawer() {
+    drw.classList.remove('open'); hbg.classList.remove('open');
+    hbg.setAttribute('aria-expanded', 'false'); drw.setAttribute('aria-hidden', 'true');
+  }
+  hbg.addEventListener('click', function () {
+    var o = drw.classList.toggle('open');
+    hbg.classList.toggle('open', o);
+    hbg.setAttribute('aria-expanded', String(o));
+    drw.setAttribute('aria-hidden', String(!o));
+  });
+  drw.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeDrawer); });
+}());
+</script>
+</body>
+</html>

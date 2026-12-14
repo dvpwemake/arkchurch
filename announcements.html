@@ -42,6 +42,9 @@ body{background:var(--bg);color:var(--text);font-family:var(--fs);line-height:1.
 .ann-body { font-size:.95rem; color:var(--text-mid); white-space: pre-wrap; line-height: 1.8; }
 .ann-tag { display:inline-block; margin-top:1rem; padding:.22rem .8rem; border-radius:100px; font-size:.7rem; font-weight:600; background:var(--gold-pale); color:var(--gold); }
 .loading { text-align: center; color: var(--text-dim); font-style: italic; margin-top: 3rem; }
+.ft-legal { max-width: 800px; margin: 3rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--border-gold); text-align: center; font-size: .73rem; color: var(--text-mid); }
+.ft-legal a { color: var(--text-mid); text-decoration: underline; text-underline-offset: 2px; }
+.ft-legal a:hover { color: var(--gold); }
 </style>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6fe624edbc114795b04c98dfe07aa8a9"}'></script><!-- End Cloudflare Web Analytics --><script defer src='https://seohub.meet50hub.workers.dev/t.js'></script>
 </head>
@@ -59,6 +62,10 @@ body{background:var(--bg);color:var(--text);font-family:var(--fs);line-height:1.
       <div class="loading">Loading announcements...</div>
     </div>
   </div>
+
+  <footer class="ft-legal">
+    <p>&copy; ArkChurch, an initiative of AppChurch Global Foundation. &middot; <a href="privacy.html">Privacy</a></p>
+  </footer>
 
   <script>
     async function init() {
